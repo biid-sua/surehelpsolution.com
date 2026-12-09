@@ -2,7 +2,7 @@
 
 return [
 
-    'email' => 'info@surehelpsolutions.com',
+    'email' => 'info@surehelpsolution.com',
 
     'address' => [
         'street' => '5830 E 2nd St, Ste 7000 #36348',
