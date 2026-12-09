@@ -33,7 +33,7 @@ Search rankings depend on more than the website's code. In order of impact:
    - Use the same name, phone and website as the site.
    - Ask happy customers for reviews there.
 4. **Consistent business details everywhere** (name, phone, email):
-   - The site uses "SureHelp Solutions", +1 (858) 321-3947 and `info@surehelpsolutions.com`. Note that the email domain is *surehelpsolutions.com*, with an "s", while the website is *surehelpsolution.com*.
+   - The site uses "SureHelp Solutions", +1 (858) 321-3947 and `info@surehelpsolution.com` (same domain as the website).
    - The FAQ page's contact box also lists 1-800-SUREHELP (1-800-787-3435). Keep only the numbers that actually ring.
 5. **Links from other websites:** listings on Clutch, G2, Capterra, Yelp, the BBB, local chambers of commerce and industry associations, plus partner and customer websites linking back.
 6. **Content, every month:**

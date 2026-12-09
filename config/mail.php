@@ -115,6 +115,6 @@ return [
         'name' => env('MAIL_FROM_NAME', 'Example'),
     ],
 
-    'contact_to' => env('MAIL_CONTACT_TO', 'info@surehelpsolutions.com'),
+    'contact_to' => env('MAIL_CONTACT_TO', 'info@surehelpsolution.com'),
 
 ];
